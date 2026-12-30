@@ -1,0 +1,12 @@
+Unfair Advantage Prompt OS (Lauren Tan Prompt OS, v2) — handover edition
+
+Free to use, copy, modify and share, for personal or commercial use.
+
+Credit: built on Lauren Tan's (@poteto) 20 rules (livestream, Dec 2026).
+v2 expansion: Unfair Advantage layer, Ruthless Editor/Checker,
+security-first/stability-first coding (Zero-to-Hero, /swarm) and the Life layer.
+
+If you pass this on, keep this file and the credit in START-HERE.md.
+
+No warranty. Use common sense: never paste passwords, API keys, ID numbers or
+bank details into any AI tool.

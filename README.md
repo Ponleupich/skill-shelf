@@ -4,11 +4,11 @@ Shared shelf of AI agent skills synced across machines via Git and symlinks.
 
 ## What's Inside
 
-All 44 custom skills live under [`skills/`](skills/):
+All 45 custom skills live under [`skills/`](skills/):
 
 - **Blender (28):** `blender-addon-development`, `blender-animation`, `blender-asset-qa`, `blender-character-rigging`, `blender-clothing`, `blender-core`, `blender-environment-kits`, `blender-export-pipelines`, `blender-facial-shapekeys`, `blender-game-optimization`, `blender-geometry-nodes`, `blender-hair-grooming`, `blender-hardsurface-modeling`, `blender-lighting-lookdev`, `blender-pbr-materials`, `blender-pipeline-automation`, `blender-rendering`, `blender-retopology-uv`, `blender-scene-setup`, `blender-sculpting`, `blender-simulation`, `blender-stylized-npr`, `blender-texture-baking`, `blender-texturing`, `blender-time-of-day`, `blender-video-editing`, `blender-weather-fx`, `blender-workflow-recipes`
 - **DaVinci Resolve (12):** `resolve-audio`, `resolve-color`, `resolve-conform`, `resolve-delivery`, `resolve-edit`, `resolve-fusion`, `resolve-mcp`, `resolve-media-analysis`, `resolve-media-pool`, `resolve-rough-cut`, `resolve-session`, `resolve-tighten-recording`
-- **Other (4):** `house-style`, `release-check`, `reverse-engineer-anything`, `sculta`
+- **Other (5):** `house-style`, `release-check`, `reverse-engineer-anything`, `sculta`, `unfair-advantage-prompt-os`
 
 > Built-in Antigravity skills and Marketplace plugin skills are intentionally excluded because the app manages those directly.
 
